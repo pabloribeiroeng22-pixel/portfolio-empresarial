@@ -307,6 +307,8 @@ footer{background:var(--ink);color:rgba(255,255,255,.6);padding:48px 0 28px;font
 .mat-section .section-head h2{color:#fff;}
 .mat-section .section-head p{color:rgba(255,255,255,.68);}
 .mat-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.mat-block-title{font-family:var(--font-mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8FC2FF;font-weight:500;margin:8px 0 16px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.12);}
+.mat-grid + .mat-block-title{margin-top:44px;}
 .mat-card{display:flex;flex-direction:column;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:28px 26px;transition:background .2s,border-color .2s;}
 .mat-card:hover{background:rgba(37,99,235,.1);border-color:rgba(143,194,255,.3);}
 .mat-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;}
@@ -523,45 +525,64 @@ footer{background:var(--ink);color:rgba(255,255,255,.6);padding:48px 0 28px;font
 <h2>Ferramentas prontas para sua obra e seu escritório</h2>
 <p>Materiais que nasceram da rotina de obra e de gestão, prontos para você aplicar no seu trabalho.</p>
 </div>
+<h3 class="mat-block-title">Guias gratuitos</h3>
 <div class="mat-grid">
-
 <article class="mat-card reveal">
-<div class="mat-top"><div class="mat-icon">📝</div><span class="mat-tag">Aplicativo · licença vitalícia</span></div>
-<h3>Gerador de Relatório Técnico</h3>
-<p class="mat-desc">Relatório de visita técnica e vistoria de obra em PDF, feito no celular ou no computador, com a sua identidade.</p>
+<div class="mat-top"><div class="mat-icon">🏛️</div><span class="mat-tag">Guia gratuito</span></div>
+<h3>Guia Prático da Lei 13.303/2016</h3>
+<p class="mat-desc">Como participar de licitações das empresas estatais (Petrobras, Caixa, companhias de saneamento): a Lei das Estatais na prática.</p>
 <ul class="mat-list">
-<li>Importa sua planilha de clientes e busca por pedido, nome ou cidade</li>
-<li>20 grupos de inspeção, fotos e assinatura no relatório</li>
-<li>3 relatórios grátis para testar antes de comprar</li>
+<li>Quem segue a 13.303 e o que muda em relação à 14.133</li>
+<li>Regulamento interno, contratação semi-integrada e orçamento sigiloso</li>
+<li>Contrato de direito privado, aditivos e checklist antes de disputar</li>
 </ul>
 <div class="mat-foot">
-<div class="mat-price-row"><span class="mat-price">R$ 299</span><span class="mat-price-note">acesso vitalício · garantia de 7 dias</span></div>
+<div class="mat-price-row"><span class="mat-price small">Gratuito</span><span class="mat-price-note">guia em PDF · download livre</span></div>
 <div class="mat-actions">
-<a class="btn btn-primary" href="https://go.hotmart.com/D107612425C" rel="noopener" target="_blank">Comprar</a>
-<a class="btn btn-ghost-dark" href="https://pabloribeiroeng22.hotmart.host/gerador-de-relatorio-tecnico-367b773e-472a-462b-aed3-a570aee0011d" rel="noopener" target="_blank">Ver detalhes</a>
-<a class="btn btn-ghost-dark" href="https://pabloribeiroeng22-pixel.github.io/gerador-relatorio-tecnico/" rel="noopener" target="_blank">Testar grátis</a>
+<a class="btn btn-primary" href="img/Guia-Lei-13303-2016-Pablo-Ribeiro.pdf" download rel="noopener">Baixar guia</a>
+<a class="btn btn-ghost-dark pdf-link" data-caption="Guia Prático da Lei 13.303/2016" href="img/Guia-Lei-13303-2016-Pablo-Ribeiro.pdf" rel="noopener">Ler online</a>
 </div>
 </div>
 </article>
 
 <article class="mat-card reveal">
-<div class="mat-top"><div class="mat-icon">📈</div><span class="mat-tag">Planilha + guia em PDF</span></div>
-<h3>Obra Sob Controle</h3>
-<p class="mat-desc">Cronograma físico-financeiro para acompanhar prazo e dinheiro da obra juntos, com a lógica de mais de 25 anos de campo.</p>
+<div class="mat-top"><div class="mat-icon">🧾</div><span class="mat-tag">Guia gratuito</span></div>
+<h3>Guia da Reforma Tributária</h3>
+<p class="mat-desc">O que muda de 2026 a 2033 para engenheiros, escritórios técnicos e empresas de construção.</p>
 <ul class="mat-list">
-<li>Painel, EAP, medições e Curvas S física e financeira, ligados por fórmula</li>
-<li>Guia em PDF com o passo a passo e os erros mais comuns</li>
-<li>Funciona em Excel, LibreOffice e Google Sheets</li>
+<li>CBS, IBS, Simples Híbrido e CNPJ técnico</li>
+<li>Redução de alíquota para profissões regulamentadas e split payment</li>
+<li>Reflexos em contratos públicos, licitações e formação de preço</li>
 </ul>
 <div class="mat-foot">
-<div class="mat-price-row"><span class="mat-price">R$ 57</span><span class="mat-price-note">pagamento único · acesso imediato</span></div>
+<div class="mat-price-row"><span class="mat-price small">Gratuito</span><span class="mat-price-note">guia em PDF · download livre</span></div>
 <div class="mat-actions">
-<a class="btn btn-primary" href="https://pay.hotmart.com/R107533246B" rel="noopener" target="_blank">Comprar</a>
-<a class="btn btn-ghost-dark" href="https://pabloribeiroeng22-pixel.github.io/obra-sob-controle/" rel="noopener" target="_blank">Ver detalhes</a>
+<a class="btn btn-primary" href="img/Guia-Reforma-Tributaria-Pablo-Ribeiro.pdf" download rel="noopener">Baixar guia</a>
+<a class="btn btn-ghost-dark pdf-link" data-caption="Guia da Reforma Tributária" href="img/Guia-Reforma-Tributaria-Pablo-Ribeiro.pdf" rel="noopener">Ler online</a>
 </div>
 </div>
 </article>
 
+<article class="mat-card reveal">
+<div class="mat-top"><div class="mat-icon">⚖️</div><span class="mat-tag">Guia gratuito</span></div>
+<h3>Guia Prático da Lei 14.133/2021</h3>
+<p class="mat-desc">Como participar de licitações públicas na Nova Lei de Licitações, na lógica de quem vai disputar, não de quem vai julgar.</p>
+<ul class="mat-list">
+<li>O que mudou em relação à Lei 8.666 e as modalidades de licitação</li>
+<li>Fases, documentos de habilitação e critérios de julgamento</li>
+<li>Matriz de riscos, execução do contrato e checklist da pasta de habilitação</li>
+</ul>
+<div class="mat-foot">
+<div class="mat-price-row"><span class="mat-price small">Gratuito</span><span class="mat-price-note">guia em PDF · download livre</span></div>
+<div class="mat-actions">
+<a class="btn btn-primary" href="img/Guia-Lei-14133-2021-Pablo-Ribeiro.pdf" download rel="noopener">Baixar guia</a>
+<a class="btn btn-ghost-dark pdf-link" data-caption="Guia Prático da Lei 14.133/2021" href="img/Guia-Lei-14133-2021-Pablo-Ribeiro.pdf" rel="noopener">Ler online</a>
+</div>
+</div>
+</article>
+</div>
+<h3 class="mat-block-title">Ferramentas e serviços</h3>
+<div class="mat-grid">
 <article class="mat-card reveal">
 <div class="mat-top"><div class="mat-icon">🛡️</div><span class="mat-tag">Guia em PDF</span></div>
 <h3>Proteja seu dinheiro na obra</h3>
@@ -575,24 +596,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.6);padding:48px 0 28px;font
 <div class="mat-price-row"><span class="mat-price">R$ 33</span><span class="mat-price-note">pagamento único · acesso imediato</span></div>
 <div class="mat-actions">
 <a class="btn btn-primary" href="https://go.hotmart.com/Y108136263N" rel="noopener" target="_blank">Comprar</a>
-</div>
-</div>
-</article>
-
-<article class="mat-card reveal">
-<div class="mat-top"><div class="mat-icon">🗂️</div><span class="mat-tag">Serviço</span></div>
-<h3>Consultoria em Gestão</h3>
-<p class="mat-desc">Organização de agenda, obras, contratos, equipe e captação de clientes, com ferramentas de gestão sob medida.</p>
-<ul class="mat-list">
-<li>Diagnóstico da operação com plano de ação</li>
-<li>Implementação de ferramenta de gestão e treinamento</li>
-<li>Acompanhamento mensal com indicadores</li>
-</ul>
-<div class="mat-foot">
-<div class="mat-price-row"><span class="mat-price small">Sob consulta</span><span class="mat-price-note">etapas contratáveis juntas ou separadas</span></div>
-<div class="mat-actions">
-<a class="btn btn-primary" href="consultoria-gestao.html">Ver detalhes</a>
-<a class="btn btn-ghost-dark" href="https://wa.me/5542999189446?text=Ol%C3%A1%2C%20tenho%20interesse%20na%20consultoria%20em%20gest%C3%A3o." rel="noopener" target="_blank">Falar no WhatsApp</a>
 </div>
 </div>
 </article>
@@ -634,57 +637,59 @@ footer{background:var(--ink);color:rgba(255,255,255,.6);padding:48px 0 28px;font
 </article>
 
 <article class="mat-card reveal">
-<div class="mat-top"><div class="mat-icon">⚖️</div><span class="mat-tag">Guia gratuito</span></div>
-<h3>Guia Prático da Lei 14.133/2021</h3>
-<p class="mat-desc">Como participar de licitações públicas na Nova Lei de Licitações, na lógica de quem vai disputar, não de quem vai julgar.</p>
+<div class="mat-top"><div class="mat-icon">🗂️</div><span class="mat-tag">Serviço</span></div>
+<h3>Consultoria em Gestão</h3>
+<p class="mat-desc">Organização de agenda, obras, contratos, equipe e captação de clientes, com ferramentas de gestão sob medida.</p>
 <ul class="mat-list">
-<li>O que mudou em relação à Lei 8.666 e as modalidades de licitação</li>
-<li>Fases, documentos de habilitação e critérios de julgamento</li>
-<li>Matriz de riscos, execução do contrato e checklist da pasta de habilitação</li>
+<li>Diagnóstico da operação com plano de ação</li>
+<li>Implementação de ferramenta de gestão e treinamento</li>
+<li>Acompanhamento mensal com indicadores</li>
 </ul>
 <div class="mat-foot">
-<div class="mat-price-row"><span class="mat-price small">Gratuito</span><span class="mat-price-note">guia em PDF · download livre</span></div>
+<div class="mat-price-row"><span class="mat-price small">Sob consulta</span><span class="mat-price-note">etapas contratáveis juntas ou separadas</span></div>
 <div class="mat-actions">
-<a class="btn btn-primary" href="img/Guia-Lei-14133-2021-Pablo-Ribeiro.pdf" download rel="noopener">Baixar guia</a>
-<a class="btn btn-ghost-dark pdf-link" data-caption="Guia Prático da Lei 14.133/2021" href="img/Guia-Lei-14133-2021-Pablo-Ribeiro.pdf" rel="noopener">Ler online</a>
-</div>
-</div>
-</article>
-<article class="mat-card reveal">
-<div class="mat-top"><div class="mat-icon">🏛️</div><span class="mat-tag">Guia gratuito</span></div>
-<h3>Guia Prático da Lei 13.303/2016</h3>
-<p class="mat-desc">Como participar de licitações das empresas estatais (Petrobras, Caixa, companhias de saneamento): a Lei das Estatais na prática.</p>
-<ul class="mat-list">
-<li>Quem segue a 13.303 e o que muda em relação à 14.133</li>
-<li>Regulamento interno, contratação semi-integrada e orçamento sigiloso</li>
-<li>Contrato de direito privado, aditivos e checklist antes de disputar</li>
-</ul>
-<div class="mat-foot">
-<div class="mat-price-row"><span class="mat-price small">Gratuito</span><span class="mat-price-note">guia em PDF · download livre</span></div>
-<div class="mat-actions">
-<a class="btn btn-primary" href="img/Guia-Lei-13303-2016-Pablo-Ribeiro.pdf" download rel="noopener">Baixar guia</a>
-<a class="btn btn-ghost-dark pdf-link" data-caption="Guia Prático da Lei 13.303/2016" href="img/Guia-Lei-13303-2016-Pablo-Ribeiro.pdf" rel="noopener">Ler online</a>
-</div>
-</div>
-</article>
-<article class="mat-card reveal">
-<div class="mat-top"><div class="mat-icon">🧾</div><span class="mat-tag">Guia gratuito</span></div>
-<h3>Guia da Reforma Tributária</h3>
-<p class="mat-desc">O que muda de 2026 a 2033 para engenheiros, escritórios técnicos e empresas de construção.</p>
-<ul class="mat-list">
-<li>CBS, IBS, Simples Híbrido e CNPJ técnico</li>
-<li>Redução de alíquota para profissões regulamentadas e split payment</li>
-<li>Reflexos em contratos públicos, licitações e formação de preço</li>
-</ul>
-<div class="mat-foot">
-<div class="mat-price-row"><span class="mat-price small">Gratuito</span><span class="mat-price-note">guia em PDF · download livre</span></div>
-<div class="mat-actions">
-<a class="btn btn-primary" href="img/Guia-Reforma-Tributaria-Pablo-Ribeiro.pdf" download rel="noopener">Baixar guia</a>
-<a class="btn btn-ghost-dark pdf-link" data-caption="Guia da Reforma Tributária" href="img/Guia-Reforma-Tributaria-Pablo-Ribeiro.pdf" rel="noopener">Ler online</a>
+<a class="btn btn-primary" href="consultoria-gestao.html">Ver detalhes</a>
+<a class="btn btn-ghost-dark" href="https://wa.me/5542999189446?text=Ol%C3%A1%2C%20tenho%20interesse%20na%20consultoria%20em%20gest%C3%A3o." rel="noopener" target="_blank">Falar no WhatsApp</a>
 </div>
 </div>
 </article>
 
+<article class="mat-card reveal">
+<div class="mat-top"><div class="mat-icon">📝</div><span class="mat-tag">Aplicativo · licença vitalícia</span></div>
+<h3>Gerador de Relatório Técnico</h3>
+<p class="mat-desc">Relatório de visita técnica e vistoria de obra em PDF, feito no celular ou no computador, com a sua identidade.</p>
+<ul class="mat-list">
+<li>Importa sua planilha de clientes e busca por pedido, nome ou cidade</li>
+<li>20 grupos de inspeção, fotos e assinatura no relatório</li>
+<li>3 relatórios grátis para testar antes de comprar</li>
+</ul>
+<div class="mat-foot">
+<div class="mat-price-row"><span class="mat-price">R$ 299</span><span class="mat-price-note">acesso vitalício · garantia de 7 dias</span></div>
+<div class="mat-actions">
+<a class="btn btn-primary" href="https://go.hotmart.com/D107612425C" rel="noopener" target="_blank">Comprar</a>
+<a class="btn btn-ghost-dark" href="https://pabloribeiroeng22.hotmart.host/gerador-de-relatorio-tecnico-367b773e-472a-462b-aed3-a570aee0011d" rel="noopener" target="_blank">Ver detalhes</a>
+<a class="btn btn-ghost-dark" href="https://pabloribeiroeng22-pixel.github.io/gerador-relatorio-tecnico/" rel="noopener" target="_blank">Testar grátis</a>
+</div>
+</div>
+</article>
+
+<article class="mat-card reveal">
+<div class="mat-top"><div class="mat-icon">📈</div><span class="mat-tag">Planilha + guia em PDF</span></div>
+<h3>Obra Sob Controle</h3>
+<p class="mat-desc">Cronograma físico-financeiro para acompanhar prazo e dinheiro da obra juntos, com a lógica de mais de 25 anos de campo.</p>
+<ul class="mat-list">
+<li>Painel, EAP, medições e Curvas S física e financeira, ligados por fórmula</li>
+<li>Guia em PDF com o passo a passo e os erros mais comuns</li>
+<li>Funciona em Excel, LibreOffice e Google Sheets</li>
+</ul>
+<div class="mat-foot">
+<div class="mat-price-row"><span class="mat-price">R$ 57</span><span class="mat-price-note">pagamento único · acesso imediato</span></div>
+<div class="mat-actions">
+<a class="btn btn-primary" href="https://pay.hotmart.com/R107533246B" rel="noopener" target="_blank">Comprar</a>
+<a class="btn btn-ghost-dark" href="https://pabloribeiroeng22-pixel.github.io/obra-sob-controle/" rel="noopener" target="_blank">Ver detalhes</a>
+</div>
+</div>
+</article>
 </div>
 </div>
 </section>
